@@ -92,3 +92,4 @@ id,data,hora,fonte,servico,tipo,rua,duracao,trecho
 92,2026-12-07,19:24,whatsapp-gtj,energia,falta,(não informada),,"CEMIG INFORMA: falta de energia em 07/12 17:20 em seu bairro afeta 3243 clientes, incluindo sua unidade consumidora 3.918.155.018-65. Motivo: AINDA DESCONHECIDO. Retorno previsto para 08/12 01:29."
 93,2026-12-07,19:26,whatsapp-gtj,energia,retorno,(não informada),,A energia voltou aqui na Rua México
 94,2026-12-07,20:26,whatsapp-gtj,energia,retorno,Rua Piauí,,Na rua Piauí também voltou a energia
+95,2026-12-08,09:07,whatsapp-amigos-do-joa,agua,falta,Rua Acre,,"Rua Acre, sem água"
