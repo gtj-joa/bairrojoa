@@ -93,3 +93,5 @@ id,data,hora,fonte,servico,tipo,rua,duracao,trecho
 93,2026-12-07,19:26,whatsapp-gtj,energia,retorno,(não informada),,A energia voltou aqui na Rua México
 94,2026-12-07,20:26,whatsapp-gtj,energia,retorno,Rua Piauí,,Na rua Piauí também voltou a energia
 95,2026-12-08,09:07,whatsapp-amigos-do-joa,agua,falta,Rua Acre,,"Rua Acre, sem água"
+96,2026-12-08,10:43,whatsapp-gtj,agua,falta,(não informada),,Sem água na Pará 39
+97,2026-12-08,10:49,whatsapp-gtj,agua,falta,Rua Acre,,"Sem água rua Acre,245"
