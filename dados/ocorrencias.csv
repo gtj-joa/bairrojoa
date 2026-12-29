@@ -102,3 +102,5 @@ id,data,hora,fonte,servico,tipo,rua,duracao,trecho
 102,2026-12-27,21:50,whatsapp-gtj,energia,falta,Rua Piauí,,Boa noite.   Rua Piauí sem energia elétrica
 103,2026-12-27,21:59,whatsapp-gtj,energia,falta,Rua Ceará,,Rua Ceará sem luz:  Protocolo CEMIG: 4349252097  Previsão de retorno: 02:54
 104,2026-12-27,22:22,whatsapp-gtj,energia,retorno,(não informada),,Energia retornou
+105,2026-12-29,10:52,whatsapp-gtj,agua,falta,Rua Acre,,Rua Acre sem água
+106,2026-12-29,10:57,whatsapp-gtj,agua,falta,(não informada),,Pessoas como vamos fazer sem água só a tarde está chegando
