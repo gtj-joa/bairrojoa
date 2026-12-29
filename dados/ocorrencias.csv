@@ -104,3 +104,5 @@ id,data,hora,fonte,servico,tipo,rua,duracao,trecho
 104,2026-12-27,22:22,whatsapp-gtj,energia,retorno,(não informada),,Energia retornou
 105,2026-12-29,10:52,whatsapp-gtj,agua,falta,Rua Acre,,Rua Acre sem água
 106,2026-12-29,10:57,whatsapp-gtj,agua,falta,(não informada),,Pessoas como vamos fazer sem água só a tarde está chegando
+107,2026-12-29,12:03,whatsapp-gtj,agua,falta,Rua Pará,,Rua Pará sem agua
+108,2026-12-29,12:06,whatsapp-gtj,agua,falta,Rua Piauí,,Piauí sem água.
